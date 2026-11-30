@@ -15,7 +15,7 @@ android-gradle-lint = "1.0.0"
 android-lifecycle = "2.11.1"
 android-material = "1.14.0"
 
-compose-bom = "2026.09.00"
+compose-bom = "2026.11.01"
 compose-activity = "1.13.0"
 compose-rules = "0.6.8"
 compose-slack-lint = "1.6.1"
