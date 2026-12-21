@@ -26,7 +26,7 @@ test-android-junit = "1.3.0"
 test-espresso = "3.7.0"
 test-junit = "4.13.2"
 test-junit6 = "6.1.3"
-test-mockk = "1.14.12"
+test-mockk = "1.14.13"
 test-robolectric = "4.18.1"
 
 [plugins]
